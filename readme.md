@@ -1,6 +1,6 @@
 ### PyChrono Installation Testing Script
 
-After installed pychrono, assume you are in your pychorno conda environment, please run the following command:
+After installed PyChrono, assume you are in your PyChrono conda environment, please run the following command:
 
 1) test robot on rigid terrain
 ```bash
